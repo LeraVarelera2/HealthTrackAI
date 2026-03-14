@@ -1,0 +1,9 @@
+# API KEY
+.env
+
+# Node modules
+node_modules/
+
+# OS file
+.DS_Store
+Thumbs.db

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthTrack AI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="logo">HealthTrack AI</div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#chatbot">ChatBot</a>
+      </nav>
+    </header>
+
+    <!-- BANNER -->
+    <section id="home" class="banner">
+      <img src="img/banner.jpg" alt="banner" />
+
+      <div class="banner-text">
+        <h1 class="banner-title">Live <span>Healthier</span> with AI</h1>
+        <p>Your smart assistant for nutrition and healthy lifestyle.</p>
+      </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="cards">
+      <div class="card">
+        <img src="img/gym.jpg" />
+
+        <h3>Exercise</h3>
+
+        <p>Regular exercise improves heart health and increases energy.</p>
+      </div>
+
+      <div class="card">
+        <img src="img/food.jpg" />
+
+        <h3>Healthy Food</h3>
+
+        <p>Balanced nutrition helps your body stay strong and productive.</p>
+      </div>
+
+      <div class="card">
+        <img src="img/sleep.jpg" />
+
+        <h3>Quality Sleep</h3>
+
+        <p>Getting enough sleep helps your body recover and stay healthy.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <h2>About HealthTrack AI</h2>
+
+      <p>
+        HealthTrack AI adalah chatbot berbasis Artificial Intelligence yang
+        membantu pengguna memahami nutrisi makanan, kalori, dan pola hidup sehat
+        dengan cepat dan mudah.
+      </p>
+    </section>
+
+    <!-- CHATBOT -->
+    <section id="chatbot" class="chat-section">
+      <h2 class="chat-title">Health AI Chatbot</h2>
+
+      <div class="chat-container">
+        <div id="chat-box" class="chat-box"></div>
+
+        <form id="chat-form">
+          <div id="file-preview" class="file-preview"></div>
+
+          <input
+            type="text"
+            id="user-input"
+            placeholder="Ask about nutrition or health..."
+          />
+
+          <div class="chat-icons">
+            <img id="upload-btn" src="img/upload.png" />
+            <img id="audio-btn" src="img/audio.png" />
+          </div>
+
+          <input type="file" id="file-input" hidden />
+
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 HealthTrack AI</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  </body>
+</html>
